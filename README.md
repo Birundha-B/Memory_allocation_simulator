@@ -1,11 +1,11 @@
-# 🧠 Memory Allocation Simulator  
+#  Memory Allocation Simulator  
 
 A **Python + Streamlit** project that simulates **dynamic memory allocation** in Operating Systems using strategies like **First Fit**, **Best Fit**, **Worst Fit**, and **Next Fit**.  
 This helps visualize how processes are allocated and deallocated in memory, and how fragmentation occurs over time.  
 
 ---
 
-## 🚀 Features  
+## Features  
 
 ✅ Simulates real-time **dynamic memory allocation**  
 ✅ Supports **First Fit, Best Fit, Worst Fit, and Next Fit** algorithms  
@@ -20,7 +20,7 @@ This helps visualize how processes are allocated and deallocated in memory, and 
 
 ---
 
-## 🧩 Tech Stack  
+##  Tech Stack  
 
 - **Language:** Python  
 - **Framework:** Streamlit  
@@ -29,7 +29,7 @@ This helps visualize how processes are allocated and deallocated in memory, and 
 
 ---
 
-## 🧠 Concept Overview  
+## Concept Overview  
 
 Operating Systems dynamically allocate memory to processes based on specific strategies:  
 
